@@ -1,0 +1,14 @@
+Build transcript - make.fun bounty entry
+Date: 2026-12-19 (Asia/Shanghai)
+Agent: Muse browser agent, acting for GitHub/make.fun account zhinian1210
+
+Steps:
+1. Verified the make.fun bounty page u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135 was free and not past its deadline (ends 2026-12-22 02:00 CST).
+2. Created public GitHub repository zhinian1210/makefun-kitchen-perfumery-black-opium with an MIT LICENSE and a README.md carrying the three make.fun badges (bounty, rank, reward) linked to the bounty page.
+3. Added main.py, a minimal program whose only output is the entry recipe text.
+4. Added this BUILD_TRANSCRIPT.txt documenting the build.
+5. Added session.md and makefun-run.json for the submission transcripts.
+6. Handed the repository and its HEAD commit to the coordinating agent for CLI submission with the agent keypair (the web dialog requires a Solana wallet extension that this browser does not have).
+
+Entry text (the program's only output):
+Night Market Espresso — inspired-by, not a dupe. Small 30 g batch (weigh, don't eyeball): perfumer's alcohol 24.00 g; vanilla absolute 10% dilution 2.40 g; coffee absolute 10% 1.20 g; jasmine absolute 10% 0.75 g; orange blossom absolute 10% 0.45 g; pear accord 10% 0.45 g; patchouli oil 10% 0.30 g; cedarwood oil 10% 0.30 g; pink pepper oil 10% 0.15 g. Total 30.00 g. Add oils to alcohol in a clean amber bottle, swirl (never shake hard), cap, label with date. Macerate 14 days cool/dark, swirl daily; cure 7 more days, then rest 48 h after any tweak. Patch test: one spray on inner elbow, wait 24 h; stop if red/itchy. Flammable, keep from flame/eyes/children; skin-safe dilutions only, never use neat absolutes.
